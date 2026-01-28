@@ -1,0 +1,45 @@
+
+fuzzy_set: 
+set1={
+set1=
+{
+   x(text) contains the disease labeled as @DISEASE$ and the gene labeled as @GENE$.
+   A(x)→[0,1].
+   XXX = @GENE$. 
+   YYY = @DISEASE$. 
+   A(x) = in x both XXX and YYY occur, relationship between XXX and YYY is not clear  = 0. 
+   EXAMPLES: the examples with truth are used to help you identify A(x):
+   (1),"Our results support the hypothesis that @GENE$ genotype affects etiology and outcome of a variety of childhood @DISEASE$.",A(x)=0
+   (2),"genomic variations of @GENE$ are not likely to be substantially involved in the etiology of @DISEASE$.",A(x)=1
+   (3),"These data indicate that TGF-beta 1 and @GENE$ genes are not loci influencing @DISEASE$ susceptibility, either RR/SPMS or PPMS, in this population.",A(x)=0
+   (4),"Our results through Meta-analysis did not support the association between @GENE$ null genotype and @DISEASE$, but the smokers carring the GSTM1 null genotype might be associated with the increased risk of esophageal cancer.",A(x)=1
+   (5),"Our data suggest that functional variants within the @GENE$ gene predispose to @DISEASE$ in Caucasian females.",A(x)=0
+   (6),"Thus, our results show that the -250G/A polymorphism in the @GENE$ gene is associated with significant variations in HDL-C levels and @DISEASE$ risk in males.",A(x)=1
+   (7),"The results of this study indicate that the missense @DISEASE$ in plasma @GENE$ is associated with development of atherosclerosis in the elderly.",A(x)=0
+   (8),"Our data suggest that the -344C allele of @GENE$ gene polymorphism is associated with the genetic predisposition to develop @DISEASE$.",A(x)=1
+   (9),"the CPSI T1405N genotype appears to be an important new factor in predicting susceptibility to increased @GENE$ following surgical repair of congenital @DISEASE$ in children.",A(x)=0
+   (10),"The @GENE$-260C>T gene polymorphism was not associated with an increased risk of sub-clinical @DISEASE$ in a community population.",A(x)=1
+}
+
+fuzzy_partition:
+GAD = set1(x=**text**:"x". cannot add any content into x.)
+
+fuzzy_rule:
+if GAD membership (A(x)>0.9), then set relations to "1".
+else, then force to override relations to "0".
+
+Task: Task: strictly applying the rule, find relations.
+
+**output format requirements (JSON):**
+Output Example：
+```json
+[
+  {
+    "relations": "0"
+  }
+]
+```
+**generate JSON file** 
+    The output must be a JSON file that complies with **output format requirements (JSON):**, 
+    It must start with "```json" and end with "```". 
+    It must not include any additional explanations, text, or summaries. 

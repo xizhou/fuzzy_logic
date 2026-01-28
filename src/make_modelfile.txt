@@ -1,0 +1,8 @@
+##ollama show qwen3:30b-a3b --modelfile > modelfile
+ollama rm qwen3:30b-a3b-m
+ollama create qwen3:30b-a3b-m  --file modelfile
+
+
+##ollama show qwen3:30b-a3b-thinking-2507-q8_0 --modelfile > modelfile_2507
+##ollama rm qwen3:30b-a3b-thinking-2507-q8_0_m
+ollama create qwen3:30b-a3b-thinking-2507-q8_0_m  --file  modelfile_2507

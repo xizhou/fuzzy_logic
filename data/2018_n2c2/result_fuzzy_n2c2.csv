@@ -1,0 +1,201 @@
+id,pred,labels
+63955,STRENGTH-DRUG,STRENGTH-DRUG
+59566,No relation,No relation
+27673,ROUTE-DRUG,ROUTE-DRUG
+25714,FREQUENCY-DRUG,FREQUENCY-DRUG
+45556,STRENGTH-DRUG,STRENGTH-DRUG
+42475,DOSAGE-DRUG,DOSAGE-DRUG
+52633,DURATION-DRUG,DURATION-DRUG
+81233,FORM-DRUG,No relation
+9838,STRENGTH-DRUG,STRENGTH-DRUG
+6579,FORM-DRUG,FORM-DRUG
+74579,No relation,No relation
+79672,No relation,No relation
+76652,DOSAGE-DRUG,No relation
+70120,No relation,No relation
+89189,No relation,No relation
+74596,DOSAGE-DRUG,No relation
+22257,No relation,No relation
+3913,DOSAGE-DRUG,FORM-DRUG
+26446,No relation,No relation
+1288,No relation,No relation
+75906,No relation,No relation
+2284,FREQUENCY-DRUG,FREQUENCY-DRUG
+38000,No relation,No relation
+944,No relation,No relation
+47819,No relation,No relation
+8896,No relation,No relation
+44830,DOSAGE-DRUG,DOSAGE-DRUG
+88536,No relation,No relation
+1082,No relation,No relation
+71688,No relation,No relation
+59990,FORM-DRUG,FORM-DRUG
+15510,No relation,No relation
+75484,No relation,No relation
+58602,No relation,No relation
+70569,No relation,No relation
+57600,No relation,No relation
+46915,No relation,No relation
+47827,No relation,No relation
+42014,FORM-DRUG,FORM-DRUG
+37205,No relation,No relation
+45862,No relation,No relation
+9436,DURATION-DRUG,DURATION-DRUG
+26385,No relation,No relation
+17913,STRENGTH-DRUG,STRENGTH-DRUG
+5757,ROUTE-DRUG,ROUTE-DRUG
+25776,DOSAGE-DRUG,DOSAGE-DRUG
+75793,No relation,No relation
+4221,No relation,No relation
+88065,No relation,No relation
+26374,No relation,No relation
+24861,No relation,No relation
+4703,No relation,No relation
+14408,No relation,REASON-DRUG
+42695,No relation,No relation
+72102,No relation,No relation
+5182,No relation,No relation
+77228,No relation,No relation
+42016,No relation,No relation
+81662,No relation,No relation
+79864,No relation,No relation
+46312,No relation,No relation
+75010,ADE-DRUG,No relation
+35355,FORM-DRUG,FORM-DRUG
+42734,ROUTE-DRUG,ROUTE-DRUG
+67419,No relation,No relation
+35799,STRENGTH-DRUG,STRENGTH-DRUG
+50278,No relation,No relation
+15524,DURATION-DRUG,DURATION-DRUG
+2004,No relation,No relation
+56499,No relation,No relation
+76618,No relation,No relation
+23938,No relation,ADE-DRUG
+43656,STRENGTH-DRUG,ROUTE-DRUG
+61031,No relation,No relation
+67123,No relation,No relation
+69057,No relation,No relation
+83162,No relation,No relation
+86882,No relation,No relation
+78860,No relation,No relation
+69599,No relation,No relation
+64894,No relation,No relation
+7815,ROUTE-DRUG,ROUTE-DRUG
+70381,No relation,No relation
+78418,No relation,No relation
+46754,No relation,No relation
+37025,FORM-DRUG,FORM-DRUG
+74868,No relation,No relation
+75013,No relation,No relation
+33622,REASON-DRUG,ADE-DRUG
+46376,REASON-DRUG,REASON-DRUG
+64316,FREQUENCY-DRUG,FREQUENCY-DRUG
+15817,No relation,REASON-DRUG
+62071,DOSAGE-DRUG,STRENGTH-DRUG
+61143,FREQUENCY-DRUG,FREQUENCY-DRUG
+52732,No relation,No relation
+38637,No relation,No relation
+14093,No relation,No relation
+42013,DOSAGE-DRUG,DOSAGE-DRUG
+7741,No relation,No relation
+90323,No relation,No relation
+16224,No relation,No relation
+56997,No relation,No relation
+53655,No relation,No relation
+29198,REASON-DRUG,REASON-DRUG
+17118,ROUTE-DRUG,ROUTE-DRUG
+86425,DOSAGE-DRUG,No relation
+23995,STRENGTH-DRUG,STRENGTH-DRUG
+14361,No relation,No relation
+66373,No relation,No relation
+73742,No relation,No relation
+36678,REASON-DRUG,REASON-DRUG
+54147,STRENGTH-DRUG,STRENGTH-DRUG
+66712,No relation,No relation
+33755,No relation,No relation
+26762,STRENGTH-DRUG,STRENGTH-DRUG
+75070,No relation,No relation
+7854,DURATION-DRUG,DURATION-DRUG
+72240,No relation,No relation
+2280,No relation,REASON-DRUG
+73609,No relation,No relation
+24814,No relation,No relation
+74359,No relation,No relation
+84482,No relation,No relation
+30057,No relation,No relation
+43504,No relation,No relation
+88964,DOSAGE-DRUG,No relation
+33084,FREQUENCY-DRUG,FREQUENCY-DRUG
+36349,STRENGTH-DRUG,STRENGTH-DRUG
+17171,FORM-DRUG,FORM-DRUG
+90351,No relation,No relation
+24687,No relation,No relation
+22041,ADE-DRUG,No relation
+67961,No relation,No relation
+3622,No relation,No relation
+75998,No relation,No relation
+44081,DOSAGE-DRUG,No relation
+80613,No relation,No relation
+11522,No relation,No relation
+78021,No relation,No relation
+41063,ROUTE-DRUG,ROUTE-DRUG
+34982,DOSAGE-DRUG,DOSAGE-DRUG
+15004,STRENGTH-DRUG,STRENGTH-DRUG
+84627,No relation,No relation
+87772,No relation,No relation
+25289,No relation,No relation
+79022,No relation,No relation
+26315,ROUTE-DRUG,ROUTE-DRUG
+14999,DOSAGE-DRUG,DOSAGE-DRUG
+44792,FREQUENCY-DRUG,FREQUENCY-DRUG
+42354,No relation,No relation
+63638,No relation,No relation
+66874,No relation,No relation
+83898,No relation,No relation
+87554,No relation,No relation
+8306,No relation,No relation
+79355,No relation,No relation
+21838,DOSAGE-DRUG,STRENGTH-DRUG
+13263,No relation,No relation
+75993,No relation,No relation
+51581,ROUTE-DRUG,ROUTE-DRUG
+22293,No relation,No relation
+72666,No relation,No relation
+9122,No relation,No relation
+48251,FORM-DRUG,FORM-DRUG
+49494,No relation,No relation
+73702,No relation,No relation
+19631,No relation,No relation
+73788,No relation,No relation
+56799,ROUTE-DRUG,ROUTE-DRUG
+76228,No relation,No relation
+20189,FORM-DRUG,FORM-DRUG
+89802,No relation,No relation
+35593,FREQUENCY-DRUG,FREQUENCY-DRUG
+58175,DOSAGE-DRUG,DOSAGE-DRUG
+15327,ROUTE-DRUG,FORM-DRUG
+3265,FREQUENCY-DRUG,FREQUENCY-DRUG
+52943,FREQUENCY-DRUG,FREQUENCY-DRUG
+10144,No relation,No relation
+15675,No relation,No relation
+32487,DOSAGE-DRUG,DOSAGE-DRUG
+5932,No relation,No relation
+9346,FORM-DRUG,ROUTE-DRUG
+29331,FREQUENCY-DRUG,FREQUENCY-DRUG
+56302,DOSAGE-DRUG,ROUTE-DRUG
+70270,No relation,No relation
+11729,DOSAGE-DRUG,DOSAGE-DRUG
+20989,FORM-DRUG,FORM-DRUG
+4716,No relation,No relation
+67678,No relation,No relation
+80713,No relation,No relation
+6561,FREQUENCY-DRUG,FREQUENCY-DRUG
+75193,No relation,No relation
+88383,No relation,No relation
+65138,No relation,No relation
+54157,DOSAGE-DRUG,DOSAGE-DRUG
+83507,No relation,No relation
+56136,No relation,No relation
+77730,No relation,No relation
+37031,STRENGTH-DRUG,STRENGTH-DRUG
+41069,REASON-DRUG,DURATION-DRUG

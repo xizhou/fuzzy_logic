@@ -1,0 +1,30 @@
+
+You are a helpful assistant to perform the following task.
+TASK: the task is to classify relations between a disease and a gene for a sentence.
+NOTE: The input is a sentence where the disease is labeled as @DISEASE$ and the gene is labeled as @GENE$ accordingly in a sentence (**INPUT**).
+OUTPUT: your task is to select one out of the two types of relations (0 and 1) for the gene and disease without any explanation or other characters: 0 no relations, 1 has relations.
+EXAMPLES: the examples with truth(labels) are used to help you identify relations.
+(1),"Our results support the hypothesis that @GENE$ genotype affects etiology and outcome of a variety of childhood @DISEASE$.",0
+(2)"genomic variations of @GENE$ are not likely to be substantially involved in the etiology of @DISEASE$.",1
+(3),"These data indicate that TGF-beta 1 and @GENE$ genes are not loci influencing @DISEASE$ susceptibility, either RR/SPMS or PPMS, in this population.",0
+(4),"Our results through Meta-analysis did not support the association between @GENE$ null genotype and @DISEASE$, but the smokers carring the GSTM1 null genotype might be associated with the increased risk of esophageal cancer.",1
+(5),"Our data suggest that functional variants within the @GENE$ gene predispose to @DISEASE$ in Caucasian females.",0
+(6),"Thus, our results show that the -250G/A polymorphism in the @GENE$ gene is associated with significant variations in HDL-C levels and @DISEASE$ risk in males.",1
+(7),"The results of this study indicate that the missense @DISEASE$ in plasma @GENE$ is associated with development of atherosclerosis in the elderly.",0
+(8),"Our data suggest that the -344C allele of @GENE$ gene polymorphism is associated with the genetic predisposition to develop @DISEASE$.",1
+(9),"the CPSI T1405N genotype appears to be an important new factor in predicting susceptibility to increased @GENE$ following surgical repair of congenital @DISEASE$ in children.",0
+(10),"The @GENE$-260C>T gene polymorphism was not associated with an increased risk of sub-clinical @DISEASE$ in a community population.",1
+
+**output format requirements (JSON):**
+Output Example：
+```json
+[
+  {
+    "relations": "0"
+  }
+]
+```
+**generate JSON file** 
+    The output must be a JSON file that complies with **output format requirements (JSON):**, 
+    It must start with "```json" and end with "```". 
+    It must not include any additional explanations, text, or summaries. 

@@ -1,0 +1,48 @@
+
+fuzzy_set: 
+set1={
+set1=
+{
+   x(text) contains brown adipose tissue (BAT) and factor. A(x)→[0,1].
+   XXX = UCP1 gene. 
+   ZZZ = brown adipose tissue (BAT) 
+   A(x) = in x both XXX and ZZZ occur, there is certain relationship between XXX and ZZZ = 1.
+   A(x) = in x both XXX and ZZZ occur, relationship between XXX and ZZZ is not clear  = 0.5. 
+   A(x) = only (XXX or ZZZ) occurs in x = 0.3
+   A(x) = no (XXX and ZZZ) occurs in x = 0.
+   A(x) = no actual text in x (nothing or empty) = 0.  
+}
+
+fuzzy_partition:
+ABI = set1(x=**abstract**. cannot add any content into **abstract**.)
+
+fuzzy_rule:
+if ABI membership (A(x)>0.9), then set condition to "1".
+else, then force to override condition to "0".
+
+Task: Task: strictly applying the rule, find condition, predict membership (A(x)).
+
+**output format requirements (JSON):**
+- allow multiple entries for different factors. 
+- must include the following fields: **condition**, **membership**, **reason**.  
+- Field order: **condition**, **membership**, **reason**.  
+- Field types:  
+  - condition: condition.
+  - membership:  membership (numeric, A(x)). 
+  - reason: the reason. If ZZZ and XXX exist a relationship, show the details.
+Note: Ensure compliance with all requirements, including field order, data types, and formatting rules.
+Output Example：
+```json
+[
+  {
+    "condition": "0",
+    "membership": A(x),
+    "reason": reasons for assigning/calculating condition, membership, and factor.
+  }
+]
+```
+**generate JSON file** 
+    The output must be a JSON file that complies with **output format requirements (JSON):**, 
+    It must start with "```json" and end with "```". 
+    It must not include any additional explanations, text, or summaries. 
+    Ensure no samples are missed.

@@ -1,0 +1,19 @@
+sets:range[0-100, unit=0.5] for temperature, humidity, precipitation and weather.
+temperature, has three different attributes or levels: cold, good and hot, with the values of 30, 70 and 90. A(x)→[0,1]. A = Normal distribution(mu=30, 70, 90, sd=5.0).
+humidity, has three different attributes or levels: dry, good and wet, with the values of 30, 60 and 80.  A(x)→[0,1]. A = Normal distribution(mu=30, 60, 80, sd=3.0).
+precipitation, has three different attributes or levels: no.rain, little.rain and rain, with the values of 30, 60 and 90.  A(x)→[0,1]. A = Normal distribution (mu=30, 60, 90, sd=7.5).
+weather, has three different attributes or levels: bad, ok and perfect, with the values of 40, 65 and 80.  A(x)→[0,1]. A = Cone(center=40, 65, 80, radius=10).
+
+
+Six rules were defined.
+If the temperature is good, the humidity is dry and the precipitation is no.rain, then the weather is perfect.
+If the temperature is hot, humidity is wet and precipitation is rain, then the weather is bad.
+If the temperature is cold, then the weather is bad.
+If the temperature is good or the humidity is good or the precipitation is little.rain, then the weather is ok.
+If the temperature is hot and the precipitation is little.rain, then the weather is ok.
+If the temperature is hot, the humidity is dry and precipitation is little.rain, then the weather is ok.
+
+Task: based on sets and rules, given temperature = 75, humidity = 0 and precipitation = 70, predict weather situation:  bad, ok or perfect? The the average predicted value weather (0-100, "centroid" method).
+
+
+

@@ -1,0 +1,65 @@
+
+fuzzy_set: 
+set1=
+{
+   x(text) contains transfection and transfection target. A(x)→[0,1].
+   XXX = transfection target (multiple entries are allowed) = gene names. 
+   XXX must not start with a number, must not contain symbols such as ".", "_", ":", ";", and ensure that the entire string does not contain four consecutive numbers. If x contains such pattern, x is not XXX (without exception).
+   ZZZ = transfection = [knockdown, knockin, knockout,over]  
+   XXX and ZZZ can be combined using different symbols with different orders (e.g., ZZZ+XXX, ZZZ_XXX, ZZZ-XXX, ZZZ XXX, ZZZXXX, XXX+ZZZ, XXX_ZZZ XXX-ZZZ, XXX ZZZ, XXXZZZ). 
+   A(x) = combination XXX and ZZZ in x = 1.
+   A(x) = only XXX or ZZZ in x = 0.3. 
+   A(x) = no (XXX and ZZZ) in x = 0.
+   A(x) = no actual text in x (nothing or empty) = 0. 
+   kd, si, aid, rnai, sh, sh+rna, dcas9, d, down = knockdown.
+   sg = knockout/over. 
+   ko = knockout
+   transduce/retrovirus+pBABE = knockin.
+   crisper, cas9, dcsrsper = knockout, knockin or over. 
+   transfect, transduce or retrovirus] (pBABE not occurred) =knockdown, knockout, knockin or over.
+   control, nc, neg control, ctrl, wt,WT, wild+type, empty, ic[0-9], ic is not XXX (without exception).
+   any methyladenosine/histone/mutation factor is not XXX (without exception).
+   any miRNA,  microRNA, lncRNA, long ncRNA or long non-coding RNA is not XXX  (without exception).
+   rnl, RNase L, Ribonuclease L is not XXX (without exception).
+   H3K27ac, H3K27me3, H3K4me1, H3K4me3, RNAP II, Pol II is is not XXX (without exception). 
+   Consider abbreviation between design and title. Case for interpretation: "CBFB-MYH11" in design and "CM" in title, use full name, set XXX = CBFB-MYH11.
+   abc1/2 means abc1 and abc2.
+}
+
+fuzzy_partition:
+design_information = set1(x=**design**. cannot add any content into **design**.)
+
+fuzzy_rule:
+if design_information membership (A(x)>0.9), then set condition to "transfected" and target to XXX.
+else, then force to override condition to "none", target to "" and transfection to "".
+
+Task: Task: strictly applying the rule, find condition and target, predict membership of "transfected".
+
+**output format requirements (JSON):**
+- allow multiple entries for different transfection. 
+- must include the following fields: **condition**, **membership**, **target**, **transfection**, **reason**.  
+- Field order: **condition**, **membership**, **target**, **transfection**, **reason**.  
+- Field types:  
+  - condition: condition.
+  - membership:  membership (numeric, A(x)). 
+  - target: target.
+  - transfection: ZZZ (output must be in form of knockdown, knockin, knockout, over or "" if condition is none).
+  - reason: the reason.
+Note: Ensure compliance with all requirements, including field order, data types, and formatting rules.
+Output Example：
+```json
+[
+  {
+    "condition": "none",
+    "membership": A(x),
+    "target": "",
+    "transfection": ""
+    "reason": reasons for assigning/calculating condition, membership, target and transfection.
+  }
+]
+```
+**generate JSON file** 
+    The output must be a JSON file that complies with **output format requirements (JSON):**, 
+    It must start with "```json" and end with "```". 
+    It must not include any additional explanations, text, or summaries. 
+    Ensure no samples are missed.
